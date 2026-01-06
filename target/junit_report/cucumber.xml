@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="34.338" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="Search Mobile" name="Search Mobile" time="34.147">
+<system-out><![CDATA[
+Given user navigates to amazon "url"........................................passed
+And user clicks on sign in option...........................................passed
+And user enters email id and click on continue..............................passed
+And user enters password and click on sign in...............................passed
+Then user successfully logged into Amazon...................................passed
+And user enters search mobile name and click on search......................passed
+And find Lowest and Highest price product...................................passed
+Then click on lowest value product and print details........................passed
+Then click on highest value product and print details.......................passed
+]]></system-out>
+</testcase>
+</testsuite>

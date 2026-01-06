@@ -1,0 +1,5 @@
+package eds.test.amazon.utils;
+
+public class ActionUtil {
+
+}
